@@ -1,5 +1,28 @@
 # EduSphere — Student Management Portal (MERN Stack)
 
+##screenshots
+
+<img width="1848" height="843" alt="Screenshot 2026-12-13 211416" src="https://github.com/user-attachments/assets/b295cbf5-15f4-4715-be97-69d53828b7c7" />
+<img width="1873" height="812" alt="Screenshot 2026-12-13 211603" src="https://github.com/user-attachments/assets/eea64d01-3283-4cdc-8f73-f1154d753b0b" />
+<img width="1897" height="837" alt="Screenshot 2026-12-13 211833" src="https://github.com/user-attachments/assets/afb770f0-9aa9-4287-ae1b-37cf7b22d437" />
+<img width="1884" height="822" alt="Screenshot 2026-12-13 211742" src="https://github.com/user-attachments/assets/5ad139ec-a60f-433d-898e-65d8d2e6e0f5" />
+<img width="1877" height="820" alt="Screenshot 2026-12-13 211724" src="https://github.com/user-attachments/assets/c4453d0f-a60e-4fab-bf37-8f397594cf49" />
+<img width="1897" height="829" alt="Screenshot 2026-12-13 211552" src="https://github.com/user-attachments/assets/546c1227-a365-4409-843e-7730963e7824" />
+<img width="1901" height="814" alt="Screenshot 2026-12-13 211533" src="https://github.com/user-attachments/assets/95506ff1-4c93-4f3f-83b8-56cd7684ffe9" />
+<img width="1888" height="833" alt="Screenshot 2026-12-13 211433" src="https://github.com/user-attachments/assets/887e187f-436e-4347-a55e-c17033c39535" />
+<img width="1848" height="843" alt="Screenshot 2026-12-13 211416" src="https://github.com/user-attachments/assets/ffe11655-2411-4087-be65-2715bed949d5" />
+<img width="1884" height="841" alt="Screenshot 2026-12-13 211522" src="https://github.com/user-attachments/assets/8c7832a4-84f0-4129-bd69-57135eb87f03" />
+
+
+
+
+
+
+
+
+
+
+
 A full-stack **Student Management Portal** built with **MongoDB, Express.js, React, and Node.js**, featuring role-based access control, academic analytics, student profiles, attendance tracking, grade/GPA calculation, fee ledgers, and campus announcements.
 
 ---
